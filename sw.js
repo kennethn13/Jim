@@ -1,6 +1,6 @@
 /* Jim offline copy. The page itself is always fetched fresh when online, so phones get each update on the next launch;
    the libraries are kept on the phone and only replaced when they change. */
-const APP = 'jim-app-59c3a594c911', LIB = 'jim-lib-8fb7aea2f3e7';
+const APP = 'jim-app-301d3b61af59', LIB = 'jim-lib-8fb7aea2f3e7';
 const CORE_APP = ["./", "./index.html", "./manifest.webmanifest", "./icons/apple-touch-icon.png", "./icons/icon-192.png"], CORE_LIB = ["./vendor/pdf.min.js", "./vendor/pdf.worker.min.js", "./vendor/pdf-lib.min.js", "./vendor/fflate.min.js", "./vendor/fonts/inter-latin.woff2", "./vendor/fonts/inter-latin-ext.woff2", "./vendor/cmaps.json", "./vendor/fonts.json", "./vendor/wasm.json", "./vendor/jbig2_nowasm_fallback.js", "./vendor/openjpeg_nowasm_fallback.js"];
 
 self.addEventListener('install', e => {

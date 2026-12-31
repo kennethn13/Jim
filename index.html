@@ -463,25 +463,28 @@ input.fld[type=checkbox],input.fld[type=radio]{accent-color:#1f4fd1}
     --lgThick:light-dark(rgba(246,248,251,.8),rgba(34,40,47,.8));
     --lgFx:blur(12px) saturate(190%) brightness(1.05);
     --lgSheen:linear-gradient(180deg,light-dark(rgba(255,255,255,.3),rgba(255,255,255,.02)) 0%,light-dark(rgba(255,255,255,.08),rgba(255,255,255,0)) 45%,light-dark(rgba(255,255,255,.32),rgba(255,255,255,.09)) 100%);
-    --lgEdge:inset 0 1px 2px light-dark(rgba(40,55,80,.1),rgba(0,0,0,.3)),inset 0 -10px 16px -10px light-dark(rgba(255,255,255,.8),rgba(255,255,255,.18)),0 0 0 .5px light-dark(rgba(40,55,80,.16),rgba(0,0,0,.5));
-    --lgDrop:0 .5px 1px light-dark(rgba(30,40,60,.1),rgba(0,0,0,.35)),0 16px 36px -10px light-dark(rgba(30,40,60,.3),rgba(0,0,0,.6));
-    --lgRimLight:linear-gradient(180deg,rgba(255,255,255,.32) 0%,rgba(255,255,255,.06) 38%,rgba(255,255,255,.42) 72%,rgba(255,255,255,.96) 100%),linear-gradient(125deg,rgba(255,255,255,.6) 0%,rgba(255,255,255,0) 22%);
+    --lgEdge:inset 0 0 10px light-dark(rgba(255,255,255,.6),rgba(255,255,255,.08)),inset 0 -5px 9px -4px light-dark(rgba(255,255,255,.95),rgba(255,255,255,.26)),inset 0 4px 7px -4px light-dark(rgba(255,255,255,.85),rgba(255,255,255,.16)),inset 3px 0 7px -5px light-dark(rgba(255,255,255,.7),rgba(255,255,255,.1)),inset -3px 0 7px -5px light-dark(rgba(255,255,255,.7),rgba(255,255,255,.1));
+    --lgDrop:0 .5px 1px light-dark(rgba(30,40,60,.06),rgba(0,0,0,.25)),0 10px 28px -12px light-dark(rgba(30,40,60,.24),rgba(0,0,0,.55));
+    --lgRimLight:linear-gradient(180deg,rgba(255,255,255,.2) 0%,rgba(255,255,255,.03) 40%,rgba(255,255,255,.28) 74%,rgba(255,255,255,.75) 100%),linear-gradient(125deg,rgba(255,255,255,.35) 0%,rgba(255,255,255,0) 20%);
     --lgTint:linear-gradient(180deg,rgba(255,255,255,.14),rgba(255,255,255,0) 45%,rgba(255,255,255,.24));
     --lgLens:linear-gradient(180deg,light-dark(rgba(255,255,255,.72),rgba(255,255,255,.07)),light-dark(rgba(255,255,255,.96),rgba(255,255,255,.17)));
-    --lgLensEdge:inset 0 1px 1px light-dark(rgba(40,55,80,.08),rgba(0,0,0,.3)),inset 0 -1px 0 light-dark(#fff,rgba(255,255,255,.5)),0 0 0 .5px light-dark(rgba(40,55,80,.14),rgba(0,0,0,.45)),0 4px 10px -3px light-dark(rgba(30,40,60,.25),rgba(0,0,0,.55));
+    --lgLensEdge:inset 0 0 7px light-dark(rgba(255,255,255,.95),rgba(255,255,255,.1)),inset 0 -3px 6px -3px light-dark(#fff,rgba(255,255,255,.3)),0 3px 9px -3px light-dark(rgba(30,40,60,.2),rgba(0,0,0,.5));
   }
   .top .lead>.grpb,.top .trail>.grpb,.bar,.eh>.grpb,.eh>.wt,.tools,.ed:not(.optsOpen) .props,#tip,.bento li{background:var(--lgSheen),var(--lgBase);-webkit-backdrop-filter:var(--lgFx);backdrop-filter:var(--lgFx);box-shadow:var(--lgEdge),var(--lgDrop)}
   .ed.optsOpen .props,.side,body.sideopen .side,.menu,.t,.scrim>.card{background:var(--lgSheen),var(--lgThick);-webkit-backdrop-filter:blur(24px) saturate(190%);backdrop-filter:blur(24px) saturate(190%);box-shadow:var(--lgEdge),var(--lgDrop)}
-  #saveBtn,#edDone,.btn.pri{background:var(--lgTint),color-mix(in srgb,var(--accent) 88%,transparent);-webkit-backdrop-filter:var(--lgFx);backdrop-filter:var(--lgFx);box-shadow:inset 0 1px 2px rgba(0,20,70,.3),inset 0 -10px 14px -10px rgba(255,255,255,.55),0 0 0 .5px rgba(0,30,90,.45),0 10px 22px -8px color-mix(in srgb,var(--accent) 55%,transparent)}
-  /* the rim: a crisp white edge, brightest along the bottom where light gathers in the glass */
+  #saveBtn,#edDone,.btn.pri{background:var(--lgTint),color-mix(in srgb,var(--accent) 88%,transparent);-webkit-backdrop-filter:var(--lgFx);backdrop-filter:var(--lgFx);box-shadow:inset 0 0 9px rgba(255,255,255,.16),inset 0 -5px 9px -4px rgba(255,255,255,.5),inset 0 4px 7px -4px rgba(255,255,255,.32),0 10px 22px -8px color-mix(in srgb,var(--accent) 55%,transparent)}
+  /* edges: no outline; the glass is lit softly from inside, brightest along the bottom */
   .top .lead>.grpb,.top .trail>.grpb,#saveBtn,.eh>.grpb,.eh>.wt,#edDone,.t,.bento li{position:relative}
-  :is(.top .lead>.grpb,.top .trail>.grpb,#saveBtn,.bar,.eh>.grpb,.eh>.wt,#edDone,.tools,.ed:not(.optsOpen) .props,.t,.bento li)::after{content:"";position:absolute;inset:0;z-index:2;border-radius:inherit;padding:1.5px;pointer-events:none;background:var(--lgRimLight);opacity:.9;-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0)}
+  .tgrid{gap:8px}
+  .tcard{position:relative;border-radius:20px;background:var(--lgSheen),light-dark(rgba(255,255,255,.55),rgba(255,255,255,.06));box-shadow:var(--lgEdge),0 4px 14px -8px light-dark(rgba(30,40,60,.22),rgba(0,0,0,.5))}
+  .tcard:hover{transform:none;background:var(--lgSheen),light-dark(rgba(255,255,255,.55),rgba(255,255,255,.06));box-shadow:var(--lgEdge),0 4px 14px -8px light-dark(rgba(30,40,60,.22),rgba(0,0,0,.5))}
+  .tcard:active{transform:scale(.97);background:var(--lgSheen),light-dark(rgba(255,255,255,.75),rgba(255,255,255,.12))}
   /* selected items are raised glass lenses inside the glass, like the Inbox / Draft switch */
-  .seg{background:light-dark(rgba(118,118,128,.12),rgba(0,0,0,.22));box-shadow:inset 0 1px 2px light-dark(rgba(0,0,0,.1),rgba(0,0,0,.4)),inset 0 -1px 0 light-dark(rgba(255,255,255,.9),rgba(255,255,255,.16)),0 0 0 .5px light-dark(rgba(40,55,80,.12),rgba(0,0,0,.4));border-radius:980px;padding:3px}
+  .seg{background:light-dark(rgba(118,118,128,.12),rgba(0,0,0,.22));box-shadow:inset 0 1px 4px light-dark(rgba(0,0,0,.1),rgba(0,0,0,.4)),inset 0 -4px 7px -5px light-dark(rgba(255,255,255,.95),rgba(255,255,255,.18));border-radius:980px;padding:3px}
   .seg button{border-radius:980px}
   .seg button[aria-pressed=true],.seg button[aria-selected=true]{background:var(--lgLens);box-shadow:var(--lgLensEdge)}
   .chipTog,.props>#sheetTg{background:var(--lgLens)!important;box-shadow:var(--lgLensEdge)}
-  .chipTog[aria-pressed=true]{background:var(--lgTint),var(--accent)!important;color:#fff;box-shadow:inset 0 1px 2px rgba(0,20,70,.3),inset 0 -1px 0 rgba(255,255,255,.55),0 0 0 .5px rgba(0,30,90,.4),0 4px 12px -3px color-mix(in srgb,var(--accent) 55%,transparent)}
+  .chipTog[aria-pressed=true]{background:var(--lgTint),var(--accent)!important;color:#fff;box-shadow:inset 0 0 7px rgba(255,255,255,.16),inset 0 -3px 6px -3px rgba(255,255,255,.5),0 4px 12px -3px color-mix(in srgb,var(--accent) 55%,transparent)}
   /* glass gives a little when pressed */
   :is(.tb,.tools button,.btn,#saveBtn,#edDone,.chipTog,#sheetTg,.seg button){transition:transform .2s var(--ease),background-color .15s}
   :is(.tb,.tools button,.btn,#saveBtn,#edDone,.chipTog,#sheetTg,.seg button):active{transform:scale(.92)}
@@ -601,7 +604,7 @@ input.fld[type=checkbox],input.fld[type=radio]{accent-color:#1f4fd1}
 <nav class="side" id="side" aria-label="Sidebar">
   <div class="shead">
     <svg viewBox="0 0 256 256" aria-hidden="true"><defs><linearGradient id="ig" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4aa3ff"/><stop offset="1" stop-color="#0058d6"/></linearGradient><linearGradient id="igl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/></linearGradient></defs><rect x="8" y="8" width="240" height="240" rx="56" fill="url(#ig)"/><rect x="8" y="8" width="240" height="240" rx="56" fill="url(#igl)"/><rect x="72" y="44" width="116" height="168" rx="6" fill="#fff" opacity=".45" transform="rotate(-9 130 128)"/><path d="M72 40h90l34 34v146H72z" fill="#fff"/><path d="M162 40v34h34z" fill="#cfe0f7"/><path d="M96 88h60M96 110h76" stroke="#c4ccd8" stroke-width="10" stroke-linecap="round"/><path d="M118 170h34" stroke="#c4ccd8" stroke-width="9" stroke-linecap="round"/><path d="M135.0 141.0A16.4 16.4 0 0 1 160.9 146.5A13.4 13.4 0 0 1 176.8 161.0A11.1 11.1 0 0 1 176.8 179.0A13.4 13.4 0 0 1 160.9 193.5A16.4 16.4 0 0 1 135.0 199.0A16.4 16.4 0 0 1 109.1 193.5A13.4 13.4 0 0 1 93.2 179.0A11.1 11.1 0 0 1 93.2 161.0A13.4 13.4 0 0 1 109.1 146.5A16.4 16.4 0 0 1 135.0 141.0Z" fill="none" stroke="#ff3b30" stroke-width="8" stroke-linejoin="round"/></svg>
-    <div><h1>Jim</h1><p class="ver">Version 6.3.1</p></div>
+    <div><h1>Jim</h1><p class="ver">Version 6.3.2</p></div>
   </div>
   <div class="sbody">
     <div class="snav"><button type="button" class="sitem" id="navHome"><i data-i="home"></i>Home</button><button type="button" class="sitem" id="navPages"><i data-i="grid"></i>All pages<span class="n" id="navN"></span></button></div>
